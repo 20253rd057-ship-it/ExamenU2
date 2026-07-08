@@ -1,0 +1,59 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+}
+
+
+.pantalla-navegador {
+    width: 450px;
+    height: 350px;
+    border: 1px solid black; 
+    display: flex;
+    flex-direction: column; 
+    background-color: white;
+}
+
+
+.zona-central {
+    flex: 1; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+}
+
+
+.figura {
+    width: 120px;
+    height: 1200px;
+}
+
+
+.forma-cuadrado {
+    width: 120px;
+    height: 120px;
+    border-radius: 0px; 
+}
+
+.forma-circulo {
+    width: 120px;
+    height: 120px;
+    border-radius: 100%; 
+}
+
+.color-a { background-color: rgb(111, 111, 137); }   
+.color-b { background-color: rgb(154, 118, 118); }    
+.color-c { background-color: rgb(97, 120, 97); }  
+
+
+
+.zona-botones {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    border-top: 1px solid #ccc;
+}
